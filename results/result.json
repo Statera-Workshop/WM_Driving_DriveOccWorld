@@ -1,0 +1,17 @@
+{
+ "name": "drv4_drive_occworld",
+ "group": "P4_DRIVE",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not better than the constant map",
+ "metric": "val IoU of occupied cells, 0.5-2 s ahead",
+ "value": 0.1837,
+ "chance": 0.1903,
+ "first10_loss": 1.15642,
+ "last10_loss": 0.61528,
+ "gpu_h": 0.067,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-30 18:40",
+ "notes": "Drive-OccWorld (Yang et al. 2024): memory queue with action- and semantic-conditional normalisation, autoregressive occupancy and flow; per step [0.194, 0.188, 0.181, 0.172], reference [0.19, 0.191, 0.19, 0.19]; with the images of other frames 0.1806; 4905 train / 813 val windows, 10000 steps, batch 6; peak VRAM 2.3 GiB; seed 777"
+}
